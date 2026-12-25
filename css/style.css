@@ -32,7 +32,7 @@ body {
   flex-direction: column;
 }
 .logo { display: flex; align-items: center; gap: 8px; margin-bottom: 28px; font-weight: 700; font-size: 14px; }
-.logo-badge { width: 28px; height: 28px; border-radius: 8px; background: var(--blue); display: flex; align-items: center; justify-content: center; font-weight: 700; }
+.logo-badge { color: #020617; width: 28px; height: 28px; border-radius: 8px; background: var(--blue); display: flex; align-items: center; justify-content: center; font-weight: 700; }
 .nav { display: flex; flex-direction: column; gap: 4px; flex: 1; }
 .nav-item {
   display: flex; align-items: center; gap: 10px;
@@ -102,9 +102,9 @@ input:focus, select:focus, textarea:focus { outline: 1px solid var(--blue); }
 .field { margin-bottom: 14px; }
 
 button.btn {
-  border: none; border-radius: 8px; padding: 9px 16px; font-size: 12px; font-weight: 600; cursor: pointer;
+  border: none; border-radius: 999px; padding: 10px 18px; font-size: 13px; font-weight: 600; cursor: pointer;
 }
-.btn-primary { background: var(--blue); color: #fff; }
+.btn-primary { background: var(--blue); color: #020617; }
 .btn-primary:hover { background: #0ea5e9; }
 .btn-secondary { background: #1e293b; color: #e2e8f0; }
 .btn-secondary:hover { background: #334155; }
@@ -199,3 +199,8 @@ td { padding: 10px 12px 10px 0; border-bottom: 1px solid rgba(30, 41, 59, 0.5); 
 }
 .filter-row input::placeholder { color: var(--text-dim); }
 .cell-live { color: var(--blue); font-weight: 700; }
+
+/* Focus visible, titres équilibrés, animations coupées si demandé. */
+h1, h2, h3 { text-wrap: balance; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
