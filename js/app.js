@@ -76,7 +76,7 @@ function switchSection(id) {
   if (id === "dashboard") {
     const h = new Date().getHours();
     const g = h < 6 || h >= 18 ? "Bonsoir" : "Salut";
-    title.textContent = `${g} ${getProfile().prenom} 👋`;
+    title.textContent = `${g} ${getProfile().prenom}`;
     sub.textContent = "";
   } else {
     title.textContent = NAV_ITEMS.find((n) => n.id === id).label;

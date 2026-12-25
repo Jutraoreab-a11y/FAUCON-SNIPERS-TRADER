@@ -3,7 +3,7 @@
 // même en cas de réseau faible. Les données Supabase, elles, restent
 // toujours récupérées en direct (jamais mises en cache ici).
 
-const CACHE_NAME = "faucon-shell-v2";
+const CACHE_NAME = "faucon-shell-v3";
 const SHELL_FILES = [
   "./index.html",
   "./landing.html",
